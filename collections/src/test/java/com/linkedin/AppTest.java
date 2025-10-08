@@ -1,4 +1,4 @@
-package com.frankmoley.lil;
+package com.linkedin;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 

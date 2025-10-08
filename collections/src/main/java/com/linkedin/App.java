@@ -1,4 +1,4 @@
-package com.frankmoley.lil;
+package com.linkedin;
 
 /**
  * Hello world!
